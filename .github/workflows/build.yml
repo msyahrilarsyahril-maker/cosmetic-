@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '9.1.0'
-      - run: unzip HylzicCosmetics-source.zip
+      - run: unzip -o '*.zip'
       - run: gradle build
         working-directory: HylzicCosmetics
       - uses: actions/upload-artifact@v4
